@@ -62,4 +62,17 @@ repositorio-ciberseguridad/
 
 ---
 
+## 🔍 Ejemplo de uso real
+
+Ejecuté el escáner contra mi propia máquina y detectó los siguientes puertos abiertos:
+
+- **Puerto 135** — [¿qué servicio es? ¿para qué sirve?]
+- **Puerto 139** — [¿qué servicio es? ¿para qué sirve?]
+
+### ¿Qué significa esto desde el punto de vista de seguridad?
+
+[Explica con tus palabras: ¿por qué tener puertos abiertos puede ser un riesgo?
+¿Recuerdas el concepto de "superficie de ataque"? ¿Estos puertos son peligrosos
+siempre, o depende del contexto (ej. en casa detrás de un router vs. en una empresa)?]
+
 *Proyecto desarrollado como parte de mi formación en ciberseguridad.*
